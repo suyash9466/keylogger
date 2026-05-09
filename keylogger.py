@@ -96,9 +96,9 @@ def main():
     signal.signal(signal.SIGINT, signal_handler)
 
     print("=" * 50)
-    print("      Simple Keylogger — Prodigy Task 04")
+    print("      Simple Keylogger")
     print("=" * 50)
-    print("\n  ⚠  For educational use only. Only run on")
+    print("\n   For educational use only. Only run on")
     print("     systems you own or have permission for.")
 
     while True:
